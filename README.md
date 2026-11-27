@@ -48,3 +48,7 @@ The API reads its database and signing configuration from environment variables.
 ## Release notes
 
 This repository contains source files and synthetic sample data. Local databases, real contact details, compiled APKs, build output, and developer-specific configuration are excluded. No production integration, deployment, or test result is claimed. No license file is supplied.
+
+## Source archive
+
+Download the complete sanitized Flutter and API source package: [enmaapp.zip](./enmaapp.zip).
